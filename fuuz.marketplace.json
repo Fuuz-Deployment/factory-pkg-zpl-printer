@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "factory-pkg-zpl-printer",
+  "name": "Factory Sim Labels Package",
+  "type": "app",
+  "tagline": "Part 2: a label designer, sample labels and print flows in Fuuz for the ZPL label printer simulator (Part 1) of the Factory Simulation Suite.",
+  "categories": [
+    "Manufacturing"
+  ],
+  "hosting": {
+    "cloud": {
+      "supported": true,
+      "minVersion": "2026.12.0",
+      "notes": "Needs Part 1, the Factory Sim ZPL Printer simulator, and the suite's gateway paired as sims-gateway"
+    },
+    "onprem": {
+      "supported": true,
+      "minVersion": "2026.12.0",
+      "notes": "Needs Part 1, the Factory Sim ZPL Printer simulator, and the suite's gateway paired as sims-gateway"
+    },
+    "edge": {
+      "supported": false,
+      "minVersion": "",
+      "notes": ""
+    }
+  },
+  "package": {
+    "path": "Plant Sim Labels@0.2.0.fuuz"
+  },
+  "dependsOn": []
+}

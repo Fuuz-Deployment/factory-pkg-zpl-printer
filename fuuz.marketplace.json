@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "factory-pkg-zpl-printer",
-  "name": "Factory Sim Labels Package",
+  "name": "Factory Sim ZPL Printer Package",
   "type": "app",
   "tagline": "Part 2: a label designer, sample labels and print flows in Fuuz for the ZPL label printer simulator (Part 1) of the Factory Simulation Suite.",
   "categories": [
